@@ -1,0 +1,15 @@
+my_project_profile:  # Profile name (matches dbt_project.yml)
+  target: dev  # Default target to use
+  outputs:
+    dev: # Development environment
+      type: adapter_type # Required: snowflake, bigquery, databricks, redshift, postgres, etc
+      # Connection identifiers (placeholder examples, see adapter-specific pages for supported configs)
+      account: YBMLZVU-UN54053
+      database: Test_db 
+      schema: Test_Schema       
+      # Authentication (adapter-specific)
+      auth_method: username_password  
+      username: Sai1803
+      password_credentials: Saianjali@1803
+      # Execution settings (common across adapters)
+      threads: 4   # Number of parallel threads
